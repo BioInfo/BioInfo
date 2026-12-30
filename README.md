@@ -5,7 +5,7 @@ I'm Justin Johnson. I build the tools I need and share them here: Mac apps, Clau
 ### Mac apps
 
 - [Headroom](https://github.com/BioInfo/headroom): a menu-bar gauge that shows how much of your AI coding subscriptions you have left, for Claude, Codex, Grok, GLM, MiniMax and Kimi.
-- **Meridian** (coming soon): a native macOS file manager that works like Windows Explorer, with Obsidian-style Markdown and AI through your own API key.
+- **Meridian**: a free Mac file manager that works like Windows Explorer, reads Markdown the way Obsidian does, and has an AI panel that uses your own key. Download it at [meridianfiles.app](https://meridianfiles.app).
 
 ### Editor extensions
 
