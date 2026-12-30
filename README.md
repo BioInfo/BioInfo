@@ -1,11 +1,11 @@
 <img src="assets/header.png" alt="Justin Johnson: open-source tools, built because I needed them" width="100%">
 
-I build the tools I need and share them.
+I'm Justin Johnson. I build the tools I need and share them here: Mac apps, Claude Code tools, model serving, bioinformatics and robots.
 
 ### Mac apps
 
-- [Headroom](https://github.com/BioInfo/headroom): a menu-bar gauge for how much of your AI coding subscriptions you have left. Claude, Codex, Grok, GLM, MiniMax and Kimi in one place.
-- **Meridian** (coming soon): a native macOS file manager with Explorer habits, Obsidian-style Markdown and bring-your-own-key AI.
+- [Headroom](https://github.com/BioInfo/headroom): a menu-bar gauge that shows how much of your AI coding subscriptions you have left, for Claude, Codex, Grok, GLM, MiniMax and Kimi.
+- **Meridian** (coming soon): a native macOS file manager that works like Windows Explorer, with Obsidian-style Markdown and AI through your own API key.
 
 ### Editor extensions
 
@@ -13,13 +13,13 @@ I build the tools I need and share them.
 
 ### Claude Code
 
-- [slopless](https://github.com/BioInfo/slopless): the CLAUDE.md, rules and hooks I use to get better code and more human writing out of Claude Code.
-- [claudelicious](https://github.com/BioInfo/claudelicious): the wiring behind a full Claude Code harness. Skills, hooks, memory, routing and always-on agents, and why each one is there.
-- [mneme](https://github.com/BioInfo/mneme): semantic search over your Claude Code session history. Runs locally, no cloud and no API keys.
+- [slopless](https://github.com/BioInfo/slopless): a linter for AI-sounding prose, plus the Claude Code rules and hooks I use.
+- [claudelicious](https://github.com/BioInfo/claudelicious): how I set up Claude Code, with docs, hooks, skills and templates you can copy.
+- [mneme](https://github.com/BioInfo/mneme): semantic search over your Claude Code session history. It runs on your own machine and needs no API key.
 
 ### Inference on the DGX Spark
 
-- [dendrite](https://github.com/BioInfo/dendrite): faster serving for kev decision models. Question branches share one cached state, so branch time stops growing with document length.
+- [dendrite](https://github.com/BioInfo/dendrite): faster serving for kev decision models. Questions about the same document share one cached state, so a longer document doesn't slow down each question.
 - [turboquant-dgx](https://github.com/BioInfo/turboquant-dgx): TurboQuant KV cache quantization, 1,000 experiments on a GB10. 3.88x compression at 4-bit.
 
 ### Bioinformatics and research
@@ -36,7 +36,7 @@ I build the tools I need and share them.
 
 - [Run Data Run](https://rundatarun.io), my Substack.
 - [AIXplore](https://ai.rundatarun.io), the technical blog.
-- [Builder-Leader](https://builder-leader.com): my book on doing knowledge work through a multi-agent harness.
+- [Builder-Leader](https://builder-leader.com): my book on doing knowledge work with a set of AI agents.
 - X: [@builderleader](https://x.com/builderleader)
 
 My company is [J&S Group LLC](https://jandsgroupllc.com).
